@@ -62,3 +62,36 @@ The business generates $296,384.25 gross profit with a gross profit margin of 45
 - Online Store is the leading sales channel.
 - Western Europe has the largest regional revenue share.
 - The business maintains a gross profit margin of 45.94%.
+
+
+<img width="1642" height="712" alt="Screenshot 2026-12-13 153209" src="https://github.com/user-attachments/assets/6c2eb9f0-6fb0-4d57-8690-e93aad4c9436" />
+# Product and Category Performance Dashboard | Excel
+
+## 📌 Project Overview
+An interactive Excel dashboard developed to analyse sales, revenue, gross profit, and product performance using PivotTables, PivotCharts, and Slicers.
+
+## 🛠️ Tools Used
+- Microsoft Excel
+- PivotTables
+- PivotCharts
+- Slicers
+- Data Analysis & Visualization
+
+## 📊 Dashboard Analysis 
+Camping generates the highest revenue ($199K), followed by Hiking ($180K).
+Camping generates the highest gross profit ($85K), closely followed by Hiking ($81K).
+The top 10 products by gross profit are identified to highlight the products contributing most to business profitability Summit Backpack 45L
+The Top 5 Products Sold chart identifies products with the highest recorded units sold. The highest displayed value is 181 units insulated bottle.
+The monthly revenue chart compares category performance throughout the year and helps identify seasonal sales trends.
+
+##  Interactive Filters
+- Month
+- Product Category
+- Region
+
+##  Key Insights
+- Camping is the leading category in both revenue and gross profit.
+- Hiking is the second-highest category in revenue and gross profit.
+- Camping and Hiking are important contributors to overall business performance.
+- Product-level analysis helps identify high-volume and high-profit products.
+- Monthly trends support seasonal marketing and sales planning.
